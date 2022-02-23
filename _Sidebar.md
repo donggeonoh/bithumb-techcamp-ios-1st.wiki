@@ -1,3 +1,9 @@
+### 프로젝트 작업 현황
+[작업 현황 - 스프레드시트]()
+
+### 화면 레이아웃
+[Figma 화면 레이아웃]()
+
 ### Daily Scrum
 <details>
 <summary>1주차 Daily Scrum</summary>
