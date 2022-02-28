@@ -18,6 +18,7 @@
 
 <details>
 <summary>2주차 Daily Scrum</summary>
+
  - [월요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/데일리스크럼-2주차-월요일)
  - [화요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/데일리스크럼-2주차-화요일)
  - [수요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/데일리스크럼-2주차-수요일)
@@ -41,6 +42,7 @@
 
 <details>
 <summary>2주차 작업 내역</summary>
+
  - [월요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/작업내역-2주차-월요일)
  - [화요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/작업내역-2주차-화요일)
  - [수요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/작업내역-2주차-수요일)
