@@ -28,6 +28,17 @@
 
 </details>
 
+<summary>3주차 Daily Scrum</summary>
+
+ - [월요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/데일리스크럼-3주차-월요일)
+ - [화요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/데일리스크럼-3주차-화요일)
+ - [수요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/데일리스크럼-3주차-수요일)
+ - [목요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/데일리스크럼-3주차-목요일)
+ - [금요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/데일리스크럼-3주차-금요일)
+ - [토요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/데일리스크럼-3주차-토요일)
+
+</details>
+
 ### 작업 내역
 <details>
 <summary>1주차 작업 내역</summary>
@@ -52,6 +63,17 @@
 
 </details>
 
+<summary>3주차 작업 내역</summary>
+
+ - [월요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/작업내역-3주차-월요일)
+ - [화요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/작업내역-3주차-화요일)
+ - [수요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/작업내역-3주차-수요일)
+ - [목요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/작업내역-3주차-목요일)
+ - [금요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/작업내역-3주차-금요일)
+ - [토요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/작업내역-3주차-토요일)
+
+</details>
+
 ### 멘토링 데이
 <details>
 <summary>1주차 멘토링 데이</summary>
@@ -66,5 +88,13 @@
 
  - [수요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/멘토링-데이-2주차-수요일)
  - [토요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/멘토링-데이-2주차-토요일)
+
+</details>
+
+<details>
+<summary>2주차 멘토링 데이</summary>
+
+ - [수요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/멘토링-데이-3주차-수요일)
+ - [토요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/멘토링-데이-3주차-토요일)
 
 </details>
