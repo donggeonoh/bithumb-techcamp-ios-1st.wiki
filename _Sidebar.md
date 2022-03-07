@@ -28,6 +28,7 @@
 
 </details>
 
+<details>
 <summary>3주차 Daily Scrum</summary>
 
  - [월요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/데일리스크럼-3주차-월요일)
@@ -63,6 +64,7 @@
 
 </details>
 
+<details>
 <summary>3주차 작업 내역</summary>
 
  - [월요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/작업내역-3주차-월요일)
