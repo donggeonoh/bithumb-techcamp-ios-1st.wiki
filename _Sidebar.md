@@ -1,8 +1,8 @@
 ### 프로젝트 작업 현황
-[작업 현황 - 스프레드시트]()
+[작업 현황 - 스프레드시트](https://docs.google.com/spreadsheets/d/17PGqjLfIS2NheNBMlWORhSCdNVL2spsU7sMZsmL8rug/edit#gid=0)
 
 ### 화면 레이아웃
-[화면 레이아웃 - Figma]()
+[화면 레이아웃 - Figma](https://www.figma.com/file/WDiZJHcrpAAsy3rXXHty4d/Untitled?node-id=0%3A1)
 
 ### Daily Scrum
 <details>
