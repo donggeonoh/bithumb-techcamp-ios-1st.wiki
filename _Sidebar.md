@@ -1,3 +1,6 @@
+### 그라운드 룰
+[그라운드 룰](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+
 ### 프로젝트 작업 현황
 [작업 현황 - 스프레드시트](https://docs.google.com/spreadsheets/d/17PGqjLfIS2NheNBMlWORhSCdNVL2spsU7sMZsmL8rug/edit#gid=0)
 
