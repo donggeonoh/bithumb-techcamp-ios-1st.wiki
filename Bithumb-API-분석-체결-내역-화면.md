@@ -3,7 +3,7 @@
 - 체결 가격 :  `contPrice`
 - 체결 수량 : `contQty`
 - 체결 시각 : `contDtm`
-
+- URL : `https://api.bithumb.com/public/transaction_history/{symbol}_KRW`
 ```json
 {
     "type" : "transaction",
