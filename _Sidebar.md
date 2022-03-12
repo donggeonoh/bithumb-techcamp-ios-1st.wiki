@@ -11,11 +11,11 @@
 <details>
 <summary>Bithumb API 분석</summary>
 
- - [코인 리스트 화면 (메인 화면)](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/Bithumb-API-분석-메인-화면)
+ - [코인 리스트 화면 (메인 화면)](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/Bithumb-API-분석-코인-리스트-화면-(메인-화면))
  - [코인 상세 화면](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/Bithumb-API-분석-코인-상세-화면)
- - [그래프 화면](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/Bithumb-API-분석-그래프-화면)
- - [호가 화면](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/Bithumb-API-분석-호가-화면)
- - [체결 내역 화면](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/Bithumb-API-분석-체결-내역-화면)
+ - [코인 상세 화면 - 차트](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/Bithumb-API-분석-그래프-화면)
+ - [코인 상세 화면 - 호가](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/Bithumb-API-분석-호가-화면)
+ - [코인 상세 화면 - 체결 내역](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/Bithumb-API-분석-체결-내역-화면)
  - [입출금 현황 화면](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/Bithumb-API-분석-입출금-현황-화면)
 
 </details>
