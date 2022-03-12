@@ -7,6 +7,19 @@
 ### 화면 레이아웃
 [화면 레이아웃 - Figma](https://www.figma.com/file/WDiZJHcrpAAsy3rXXHty4d/Untitled?node-id=0%3A1)
 
+### Bithumb API 분석
+<details>
+<summary>Bithumb API 분석</summary>
+
+ - [코인 리스트 화면 (메인 화면)](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/Bithumb-API-분석-메인-화면)
+ - [코인 상세 화면](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/Bithumb-API-분석-코인-상세-화면)
+ - [그래프 화면](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/Bithumb-API-분석-그래프-화면)
+ - [호가 화면](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/Bithumb-API-분석-호가-화면)
+ - [체결 내역 화면](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/Bithumb-API-분석-체결-내역-화면)
+ - [입출금 현황 화면](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/Bithumb-API-분석-입출금-현황-화면)
+
+</details>
+
 ### Daily Scrum
 <details>
 <summary>1주차 Daily Scrum</summary>
@@ -79,16 +92,6 @@
 
 </details>
 
-### 트러블 슈팅
- - [Network](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-Network)
- - [Core Data](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-Core-Data)
- - [코인 리스트 화면 (메인화면)](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-코인-리스트)
- - [코인 상세 화면](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-코인-상세)
- - [코인 상세 화면 - 차트](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-코인-상세-차트)
- - [코인 상세 화면 - 호가](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-코인-상세-호가)
- - [코인 상세 화면 - 체결내역](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-코인-상세-체결내역)
- - [입출금 현황 화면](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-입출금-현황)
-
 ### 멘토링 데이
 <details>
 <summary>1주차 멘토링 데이</summary>
@@ -113,3 +116,13 @@
  - [토요일](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/멘토링-데이-3주차-토요일)
 
 </details>
+
+### 트러블 슈팅
+ - [Network](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-Network)
+ - [Core Data](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-Core-Data)
+ - [코인 리스트 화면 (메인화면)](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-코인-리스트)
+ - [코인 상세 화면](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-코인-상세)
+ - [코인 상세 화면 - 차트](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-코인-상세-차트)
+ - [코인 상세 화면 - 호가](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-코인-상세-호가)
+ - [코인 상세 화면 - 체결내역](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-코인-상세-체결내역)
+ - [입출금 현황 화면](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-입출금-현황)
