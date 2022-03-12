@@ -80,17 +80,12 @@
 </details>
 
 ### 트러블 슈팅
-<details>
-<summary>트러블 슈팅</summary>
-
  - [코인 리스트 화면 (메인화면)](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-코인-리스트)
  - [코인 상세 화면](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-코인-상세)
  - [코인 상세 화면 - 차트](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-코인-상세-차트)
  - [코인 상세 화면 - 호가](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-코인-상세-호가)
  - [코인 상세 화면 - 체결내역](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-코인-상세-체결내역)
  - [입출금 현황 화면](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-입출금-현황)
-
-</details>
 
 ### 멘토링 데이
 <details>
