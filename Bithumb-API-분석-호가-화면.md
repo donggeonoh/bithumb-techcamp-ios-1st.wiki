@@ -37,13 +37,12 @@
     }
 }
 ```
-    
 
 ### WebSocket public API - orderbookdepth
 - 주문 타입: `orderType`
 - 호가 : `price`
 - 잔량: `quantity`
-    - URL: wss://pubwss.bithumb.com/pub/ws
+- URL: wss://pubwss.bithumb.com/pub/ws
 
 - 구독 요청 형식:
     - type: orderbookdepth
