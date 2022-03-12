@@ -32,7 +32,7 @@
 ### Bithumb Public API - Transaction history
 
 - 현재가 : `price`
-    - URL: `https://api.bithumb.com/public/transaction_history/{symbol}_KRW?count=1`
+- URL: `https://api.bithumb.com/public/transaction_history/{symbol}_KRW?count=1`
     
 ```json
 {
