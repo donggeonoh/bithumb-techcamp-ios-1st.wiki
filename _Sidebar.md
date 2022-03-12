@@ -79,6 +79,11 @@
 
 </details>
 
+### 트러블 슈팅
+ - [입출금 현황](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/입출금-현황)
+ - [입출금 현황](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/입출금-현황)
+ - [입출금 현황](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/입출금-현황)
+
 ### 멘토링 데이
 <details>
 <summary>1주차 멘토링 데이</summary>
