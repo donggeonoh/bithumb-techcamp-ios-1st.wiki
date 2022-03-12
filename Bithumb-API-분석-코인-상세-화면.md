@@ -3,7 +3,7 @@
 - 코인 심볼
 - 변동률 : `fluctate_rate_24H`
 - 변동가 : `fluctate_24H`
-    - URL : `https://api.bithumb.com/public/ticker/{symbol}_KRW`
+- URL : `https://api.bithumb.com/public/ticker/{symbol}_KRW`
 
 ```json
 {
