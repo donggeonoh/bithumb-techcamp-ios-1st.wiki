@@ -5,7 +5,7 @@
 - 고가 : Number(String)
 - 저가 : Number(String)
 - 거래량 : Number(String)
-    - URL : https://api.bithumb.com/public/candlestick/{order_currency}_{payment_currency}/{chart_intervals}
+- URL : https://api.bithumb.com/public/candlestick/{order_currency}_{payment_currency}/{chart_intervals}
 
 ```json
 {
