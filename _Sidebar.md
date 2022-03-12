@@ -80,6 +80,8 @@
 </details>
 
 ### 트러블 슈팅
+ - [Network](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-Network)
+ - [Core Data](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-Core-Data)
  - [코인 리스트 화면 (메인화면)](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-코인-리스트)
  - [코인 상세 화면](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-코인-상세)
  - [코인 상세 화면 - 차트](https://github.com/DonggeonOh/bithumb-techcamp-ios-1st/wiki/트러블-슈팅-코인-상세-차트)
