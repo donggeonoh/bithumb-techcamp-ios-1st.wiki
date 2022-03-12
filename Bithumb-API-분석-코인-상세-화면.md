@@ -46,6 +46,3 @@
     ]
 }
 ```
-
-### Bithumb Websocket API - Ticker
-변동률, 변동가
