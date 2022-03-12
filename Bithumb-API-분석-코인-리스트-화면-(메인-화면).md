@@ -4,7 +4,7 @@
 - 변동률 : `fluctate_rate_24H`
 - 변동가 : `fluctate_24H`
 - 거래 금액 : `acc_trade_value_24H`
-    - URL : `https://api.bithumb.com/public/ticker/ALL_KRW`
+- URL : `https://api.bithumb.com/public/ticker/ALL_KRW`
 
 ```json
 {
