@@ -1,11 +1,11 @@
 ### Bithumb Candlestick API
-- 기준 시간 : Int(String)
-- 시가 : Number(String)
-- 종가 : Number(String)
-- 고가 : Number(String)
-- 저가 : Number(String)
-- 거래량 : Number(String)
-- URL : https://api.bithumb.com/public/candlestick/{order_currency}_{payment_currency}/{chart_intervals}
+- 기준 시간 : Int
+- 시가 : String
+- 종가 : String
+- 고가 : String
+- 저가 : String
+- 거래량 : String
+- URL : `https://api.bithumb.com/public/candlestick/{order_currency}_{payment_currency}/{chart_intervals}`
 
 ```json
 {
@@ -37,6 +37,10 @@
 - 종가 : `closePrice`
 - 고가 : `lowPrice`
 - 저가 : `highPrice`
+- URL : `wss://pubwss.bithumb.com/pub/ws`
+- 구독 요청 형식:
+  - type: ticker
+  - symbols: {symbol}_KRW
 
 ```json
 {
