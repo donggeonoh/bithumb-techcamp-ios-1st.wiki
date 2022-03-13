@@ -7,13 +7,10 @@
 >
 > 다른 방법을 생각한게 프로토콜을 사용하여 API 별로 구체타입을 가지게 되면 중복 코드도 방지할 수 있고, API가 추가될 때마다 기존 코드를 수정해줄 필요가 없기 때문에 확장에 용이하다 판단했습니다.
 >
-> HTTPNetworkService의 인터페이스는 request() 메서드 하나만 사용하고 있습니다.
-```swift
-request(
-    api: APIable,
-    completionHandler: @escaping ((Result<Data, NetworkError>) -> Void
-)
-```
+<img width="1380" alt="스크린샷 2022-03-13 오후 5 21 39" src="https://user-images.githubusercontent.com/98801129/158051876-fd8344b2-4061-4d81-a1d4-7496dcd53e86.png">
+<img width="1374" alt="스크린샷 2022-03-13 오후 5 21 45" src="https://user-images.githubusercontent.com/98801129/158051872-de821b6e-b4ff-4784-b10d-684c45ec93db.png">
+
+
 
 ### 2. WebSocketNetworkService 테스트 - 허황
 > 네트워크와 무관한 HTTPNetworkService Unit Test는 다음 [링크](https://techblog.woowahan.com/2704/)를 참고해서 진행했습니다.
