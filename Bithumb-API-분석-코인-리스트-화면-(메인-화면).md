@@ -53,6 +53,7 @@
 
 - 현재가: contPrice
 - URL : wss://pubwss.bithumb.com/pub/ws
+- {"type":"transaction", "symbols":["BTC_KRW" , "ETH_KRW", ...]}
 
 ```json
 {
