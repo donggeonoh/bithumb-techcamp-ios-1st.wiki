@@ -1,48 +1,57 @@
-### Bithumb public API - Ticker
-- 코인 이름
-- 코인 심볼
-- 변동률 : `fluctate_rate_24H`
-- 변동가 : `fluctate_24H`
-- URL : `https://api.bithumb.com/public/ticker/{symbol}_KRW`
-
+### Bithumb WebSocket public API - Ticker
+- 변동가 : `chgAmt`
+- 변동률 : `chgRate`
+- URL: `wss://pubwss.bithumb.com/pub/ws`
+- 구독 요청 형식
+  + type : ticker
+  + symbol : 
+  + tick Types : 24H
 ```json
 {
-    "status": "0000",
-    "data": {
-        "BTC": { // 코인명을 딕셔너리의 키로 활용함
-            "opening_price": "46471000",
-            "closing_price": "46004000",
-            "min_price": "45488000",
-            "max_price": "46616000",
-            "units_traded": "1878.61735371",
-            "acc_trade_value": "86538451000.5928",
-            "prev_closing_price": "46466000",
-            "units_traded_24H": "3814.930979",
-            "acc_trade_value_24H": "174575188232.8074",
-            "fluctate_24H": "1176000",
-            "fluctate_rate_24H": "2.62"
-        },
-				...
-        "date": "1645590822040"
+    "type" : "ticker",
+    "content" : {
+	"symbol" : "BTC_KRW",			// 통화코드
+	"tickType" : "24H",			// 변동 기준시간- 30M, 1H, 12H, 24H, MID
+	"date" : "20200129",			// 일자
+	"time" : "121844",			// 시간
+	"openPrice" : "2302",			// 시가
+	"closePrice" : "2317",			// 종가
+	"lowPrice" : "2272",			// 저가
+	"highPrice" : "2344",			// 고가
+	"value" : "2831915078.07065789",	// 누적거래금액
+	"volume" : "1222314.51355788",	        // 누적거래량
+	"sellVolume" : "760129.34079004",	// 매도누적거래량
+	"buyVolume" : "462185.17276784",	// 매수누적거래량
+	"prevClosePrice" : "2326",		// 전일종가
+	"chgRate" : "0.65",			// 변동률
+	"chgAmt" : "15",			// 변동금액
+	"volumePower" : "60.80"			// 체결강도
     }
 }
 ```
 
-### Bithumb Websocket API - Transaction history
+### Bithumb Websocket API - Transaction
 - 현재가 : `price`
-- URL: `https://api.bithumb.com/public/transaction_history/{symbol}_KRW?count=1`
+- URL: `wss://pubwss.bithumb.com/pub/ws`
+- 구독 요청 형식
+  + type : transaction
+  + symbol : 
     
 ```json
 {
-    "status": "0000",
-    "data": [
-        {
-            "transaction_date": "2022-02-23 14:17:52",
-            "type": "bid",
-            "units_traded": "0.0117",
-            "price": "45941000",
-            "total": "537509"
-        }
-    ]
+    "type" : "transaction",
+    "content" : {
+    	"list" : [
+	    {
+		"symbol" : "BTC_KRW",			  // 통화코드
+		"buySellGb" : "1",     			  // 체결종류(1:매도체결, 2:매수체결)		 
+                "contPrice" : "10579000",		  // 체결가격
+		"contQty" : "0.01",			  // 체결수량
+		"contAmt" : "105790.00",		  // 체결금액
+		"contDtm" : "2020-01-29 12:24:18.830039", // 체결시각
+		"updn" : "dn"	                          // 직전 시세와 비교 : up-상승, dn-하락
+		}
+	]
+    }
 }
 ```
